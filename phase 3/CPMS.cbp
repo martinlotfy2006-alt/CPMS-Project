@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="CPMS" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/CPMS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/CPMS" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-std=c++17" />
+			<Add option="-Wall" />
+			<Add directory="Integration" />
+			<Add directory="Person1" />
+			<Add directory="Person2/include" />
+			<Add directory="Person3" />
+			<Add directory="Person4" />
+			<Add directory="Person5" />
+		</Compiler>
+		<Unit filename="Integration/Adapters.h" />
+		<Unit filename="Integration/App.h" />
+		<Unit filename="Integration/FileUtil.h" />
+		<Unit filename="Person1/System.h" />
+		<Unit filename="Person2/include/AccessGrant.h" />
+		<Unit filename="Person2/include/Common.h" />
+		<Unit filename="Person2/include/CsvPermitRepository.h" />
+		<Unit filename="Person2/include/DigitalPermit.h" />
+		<Unit filename="Person2/include/IPermitRepository.h" />
+		<Unit filename="Person2/include/InMemoryPermitRepository.h" />
+		<Unit filename="Person2/include/Interfaces.h" />
+		<Unit filename="Person2/include/PermitApplication.h" />
+		<Unit filename="Person2/include/PermitController.h" />
+		<Unit filename="Person2/include/PermitService.h" />
+		<Unit filename="Person2/include/PermitView.h" />
+		<Unit filename="Person2/include/TimeUtil.h" />
+		<Unit filename="Person3/Clock.h" />
+		<Unit filename="Person3/ConsoleController.h" />
+		<Unit filename="Person3/ConsoleView.h" />
+		<Unit filename="Person3/DateTime.h" />
+		<Unit filename="Person3/DemoScenario.h" />
+		<Unit filename="Person3/Domain.h" />
+		<Unit filename="Person3/Errors.h" />
+		<Unit filename="Person3/Grants.h" />
+		<Unit filename="Person3/Plates.h" />
+		<Unit filename="Person3/Repository.h" />
+		<Unit filename="Person3/Roles.h" />
+		<Unit filename="Person3/Services.h" />
+		<Unit filename="Person3/Text.h" />
+		<Unit filename="Person4/Person4Service.h" />
+		<Unit filename="Person5/Person5Service.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="Integration/App.cpp" />
+		<Unit filename="Person1/System.cpp" />
+		<Unit filename="Person2/src/AccessGrant.cpp" />
+		<Unit filename="Person2/src/CsvPermitRepository.cpp" />
+		<Unit filename="Person2/src/DigitalPermit.cpp" />
+		<Unit filename="Person2/src/InMemoryPermitRepository.cpp" />
+		<Unit filename="Person2/src/PermitApplication.cpp" />
+		<Unit filename="Person2/src/PermitController.cpp" />
+		<Unit filename="Person2/src/PermitService.cpp" />
+		<Unit filename="Person2/src/PermitView.cpp" />
+		<Unit filename="Person3/Clock.cpp" />
+		<Unit filename="Person3/ConsoleController.cpp" />
+		<Unit filename="Person3/ConsoleView.cpp" />
+		<Unit filename="Person3/DateTime.cpp" />
+		<Unit filename="Person3/DemoScenario.cpp" />
+		<Unit filename="Person3/Domain.cpp" />
+		<Unit filename="Person3/Grants.cpp" />
+		<Unit filename="Person3/Plates.cpp" />
+		<Unit filename="Person3/Repository.cpp" />
+		<Unit filename="Person3/Roles.cpp" />
+		<Unit filename="Person3/Services.cpp" />
+		<Unit filename="Person3/Text.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
